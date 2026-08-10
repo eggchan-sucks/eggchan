@@ -3,3 +3,4 @@
 social anxiety no long social interactions unless friends
 
 ughghhh alt account il expose myself later 
+uhhmmm ? https://rentry.co/eggchan-sucks its sosooo bbad i m not adding detail ls bruh
